@@ -1,0 +1,26 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# Editores
+.vscode/
+.idea/
+
+# Modelos treinados
+modelos/
+*.joblib
+*.pkl
+
+# Enunciado do professor (não vai para o repositório)
+Project_assignment*.pdf
+enunciado*.pdf
